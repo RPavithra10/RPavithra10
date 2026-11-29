@@ -13,7 +13,7 @@
 
 <br>
 
-# Hey there, I'm YOUR_NAME! 👋
+# Hey there, I'm R PAVITHRA! 👋
 
 ### ✨ YOUR_TAGLINE ✨
 
@@ -37,9 +37,9 @@
 
 ### Hello, World! 💗
 
-- 🎓 I'm **YOUR_NAME**, a [YOUR_YEAR] student.
+- 🎓 I'm **RPavithra**, a 2nd year student.
 - 💻 Passionate about Software Development.
-- 🌱 Currently learning **[YOUR_SKILLS]**.
+- 🌱 Currently learning ** c python Java **.
 - 🚀 Exploring Artificial Intelligence and innovative technologies.
 - 🏆 [YOUR_ACHIEVEMENT].
 - 💡 Interested in Entrepreneurship and creative problem-solving.
